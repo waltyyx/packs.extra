@@ -1,0 +1,3 @@
+[
+  { "placeId": 0, "name": "Your game here" }
+]
