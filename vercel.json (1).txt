@@ -1,0 +1,4 @@
+{
+  "rewrites": [{ "source": "/games/:file", "destination": "/api/script?file=:file" }],
+  "functions": { "api/script.js": { "includeFiles": "games/**" } }
+}
