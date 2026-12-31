@@ -2,7 +2,7 @@ local BASE = "https://cresent-seven.vercel.app/games/"
 
 -- Add one line per game: its PlaceId and its script file in public/games
 local Games = {
-    Example = { PlaceId = 0, File = "example.lua" },
+    Example = { PlaceId = 123974602339071, File = "test.lua" },
 }
 
 local SelectedName, Selected
