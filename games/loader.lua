@@ -1,4 +1,4 @@
-local BASE = "https://cresent.vercel.app/games/"
+local BASE = "https://cresent-seven.vercel.app/games/"
 
 -- Add one line per game: its PlaceId and its script file in public/games
 local Games = {
